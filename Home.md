@@ -26,6 +26,7 @@ wie wir damit arbeiten, Installationshinweise:
 - Nun installiert man im VSC noch Angular über das Terminal Kommando "npm install -g @angular/cli"
 - Über den Erweiterungstab in VSC installieren wir nun noch den "Chrome Debugger"
 - Entwicklungsbrowser ist Chrome (muss also installiert sein)
+- den Befehl: git config --global user.email "your@email.com"    absenden
 
 Stand 16.04.2018:
 Es ist ein Dummy Formular vorhanden in dem Daten eingetragen werden, es ist jedoch noch nicht möglich diese zu speichern.
